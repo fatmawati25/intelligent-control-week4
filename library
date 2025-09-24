@@ -1,1 +1,3 @@
 pip install gym tensorflow keras numpy
+atau
+pip install pygame
